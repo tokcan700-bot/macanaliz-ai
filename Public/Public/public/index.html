@@ -8345,16 +8345,8 @@ function macanalizGoalNumber(value){
     }
 
 
-    const homeGoals =
-      Number(
-        data.goals?.home
-      );
-
-
-    const awayGoals =
-      Number(
-        data.goals?.away
-      );
+    const homeGoals = macanalizGoalNumber(data.goals?.home);
+const awayGoals = macanalizGoalNumber(data.goals?.away);
 
 
     if(
@@ -9149,15 +9141,8 @@ function macanalizGoalNumber(value){
         }
 
 
-        const homeGoals =
-          Number(
-            match.score?.home
-          );
-
-        const awayGoals =
-          Number(
-            match.score?.away
-          );
+        const homeGoals = macanalizGoalNumber(match.score?.home);
+const awayGoals = macanalizGoalNumber(match.score?.away);
 
 
         if(
@@ -9260,15 +9245,8 @@ function macanalizGoalNumber(value){
       }
 
 
-      const homeGoals =
-        Number(
-          data.goals?.home
-        );
-
-      const awayGoals =
-        Number(
-          data.goals?.away
-        );
+      const homeGoals = macanalizGoalNumber(data.goals?.home);
+const awayGoals = macanalizGoalNumber(data.goals?.away);
 
 
       if(
@@ -9319,15 +9297,8 @@ function macanalizGoalNumber(value){
     }
 
 
-    const homeGoals =
-      Number(
-        item.result.homeGoals
-      );
-
-    const awayGoals =
-      Number(
-        item.result.awayGoals
-      );
+    const homeGoals = macanalizGoalNumber(item.result.homeGoals);
+const awayGoals = macanalizGoalNumber(item.result.awayGoals);
 
 
     if(
