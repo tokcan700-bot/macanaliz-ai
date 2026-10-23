@@ -7653,6 +7653,14 @@ document.addEventListener(
 
 })();
 </script>
+<script>
+function macanalizGoalNumber(value){
+  if(typeof value !== "number" && typeof value !== "string") return NaN;
+  if(typeof value === "string" && !/^\d+$/.test(value.trim())) return NaN;
+  const goal = Number(value);
+  return Number.isSafeInteger(goal) && goal >= 0 ? goal : NaN;
+}
+</script>
   <script id="macanaliz-prediction-history-v1">
 (() => {
 
