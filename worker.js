@@ -54,11 +54,11 @@ export default {
         url.pathname === "/api/fixtures" ||
         url.pathname === "/fixtures"
       ) {
-        return fixtures(env, ctx, cors, url);
+        return await fixtures(env, ctx, cors, url);
       }
 
       if (url.pathname === "/api/live") {
-        return live(env, ctx, cors, url);
+        return await live(env, ctx, cors, url);
       }
 
       if (
